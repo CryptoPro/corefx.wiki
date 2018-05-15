@@ -11,4 +11,5 @@
 6. Выполните в корне директории локального репозитория - _build-tests.cmd_
 7. В конфигурационный файл Nuget (см. п.3) необходимо добавить ключ с указанием пути к локальной сборке .Net Core,
 например `<add key="local coreclr" value="C:\Users\your_username\source\repos\corefxGit\bin\packages\Debug" />`
-
+8. После каждого билда необходимо не забывать удалять существующую копию пакета из кеша Nuget - 
+_%HOMEPATH%\.nuget\packages\runtime.win-x64.microsoft.private.corefx.netcoreapp_ и _%HOMEPATH%\.nuget\packages\microsoft.private.corefx.netcoreapp_
