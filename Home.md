@@ -5,7 +5,7 @@
    В него необходимо добавить следующую строку:
    _<add key="dotnet-core" value="https://dotnet.myget.org/F/dotnet-core/api/v3/index.json" />_
    Дополнительную информацию можно получить тут - https://github.com/dotnet/corefx/blob/master/Documentation/project-docs/dogfooding.md
-4. Необходимо клонировать репозиторий _https://github.com/KovtunovSergey/corefx.git_ в локальный репозиторий. Например, в 
+4. Необходимо клонировать репозиторий _https://github.com/KovtunovSergey/corefx.git_ в локальный репозиторий, например, в 
 %userprofile%\source\repos\corefxGit\
 5. Выполните в корне директории локального репозитория - _build.cmd_ (например, с параметрами _-framework=netcoreapp -debug_ 
 6. Выполните в корне директории локального репозитория - _build-tests.cmd_
