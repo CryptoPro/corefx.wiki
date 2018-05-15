@@ -11,4 +11,4 @@
 6. Выполните в корне директории локального репозитория - _build-tests.cmd_
 7. В конфигурационный файл Nuget (см. п.3) добавьте ключ с путем к полученной локальной сборке .Net Core:
 например, _<add key="local coreclr" value="C:\Users\your_username\source\repos\corefxGit\bin\packages\Debug" />_
-8. 
+
