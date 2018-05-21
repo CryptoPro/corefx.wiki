@@ -1,0 +1,32 @@
+### Для работы необходима установка:
+
+ * Git for windows - https://git-scm.com/download/win
+ * TortoiseGit https://tortoisegit.org/
+
+### Выгрузка репозитория:
+
+1 - Выкачиваем репозиторий: Git Clone, в url указать https://github.com/KovtunovSergey/corefx/
+
+2 - Настраиваем upstream. Правой кнопкой на папку репозитория, TortoiseGit - settings - git:
+ * **remote**: upstream
+ * **URL**: https://github.com/dotnet/corefx.git
+ * **Tags**: Reachable
+ * Нажать **Add New/Save**
+
+### Для вливания изменений из upstream:
+
+1 - Правой кнопкой на папку репозитория, TortoiseGit - Fetch:
+ * **remote**: upstream
+
+2 - Правой кнопкой на папку репозитория, TortoiseGit - Pull:
+ * **remote**: upstream
+
+3 - Разрешаем конфликты
+
+4 - Задиваем изменения на origin: Правой кнопкой на папку репозитория, TortoiseGit - Push:
+ * **remote**: origin
+
+[Источник](https://www.arundhaj.com/blog/merging-upstream-repository-into-fork-tortoise-git.html)
+
+### Указываем учётку для работы с GitHub:
+[StackOverflow](https://stackoverflow.com/questions/14000173/tortoisegit-save-user-authentication-credentials)
