@@ -29,4 +29,8 @@
 [Источник](https://www.arundhaj.com/blog/merging-upstream-repository-into-fork-tortoise-git.html)
 
 ### Указываем учётку для работы с GitHub:
+Правой кнопкой на папку репозитория, TortoiseGit - Settings:
+ * **Name**: [githubUserName]
+ * **Email**: [githubEmailAddress]
+
 [StackOverflow](https://stackoverflow.com/questions/14000173/tortoisegit-save-user-authentication-credentials)
