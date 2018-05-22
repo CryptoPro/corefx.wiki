@@ -34,3 +34,5 @@
  * **Email**: [githubEmailAddress]
 
 [StackOverflow](https://stackoverflow.com/questions/14000173/tortoisegit-save-user-authentication-credentials)
+_____________________
+[Общие советы по работе](https://github.com/moneymanagerex/moneymanagerex/wiki/Working-with-Git-and-TortoiseGit-in-Windows)
