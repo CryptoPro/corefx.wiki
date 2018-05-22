@@ -23,7 +23,7 @@
 
 3 - Разрешаем конфликты
 
-4 - Задиваем изменения на origin: Правой кнопкой на папку репозитория, TortoiseGit - Push:
+4 - Заливаем изменения на origin: Правой кнопкой на папку репозитория, TortoiseGit - Push:
  * **remote**: origin
 
 [Источник](https://www.arundhaj.com/blog/merging-upstream-repository-into-fork-tortoise-git.html)
