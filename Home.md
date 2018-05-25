@@ -1,1 +1,1 @@
-Welcome to the corefx wiki!
+Fork основной ветки CoreFx с поддержкой ГОСТ 34.10 и 34.11
