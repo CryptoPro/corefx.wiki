@@ -5,6 +5,7 @@
 **3.** Устанавливаем .NET Core runtimes с версией 2.2 и выше отсюда https://github.com/dotnet/core-setup#daily-builds
 
 **4.** Устанавливаем Latest Daily Build .NET Core SDK отсюда https://github.com/dotnet/cli/blob/master/README.md#looking-for-v1-of-the-net-core-tooling
+
 **5.** Изменяем следующие файлы в соответствующей директории SDK (например,  в C:\Program Files\dotnet\sdk\2.1.400-preview-008942\Sdks\Microsoft.NET.Sdk\targets):
 
 в _Microsoft.NET.SupportedTargetFrameworks.props_ добавляем
