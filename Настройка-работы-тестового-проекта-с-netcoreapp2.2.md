@@ -42,6 +42,6 @@
 
   `</PropertyGroup>`
 
-Значение версии `Microsoft.Private.CoreFx.NETCoreApp` берём из названия файла _Microsoft.Private.CoreFx.NETCoreApp.4.6.0-preview1-26622-0.nupkg_ расположенного в директории собранной версии CoreFX, например, ...\corefx\bin\packages\...(Debug или Release).
+Значение версии `Microsoft.Private.CoreFx.NETCoreApp` берём из названия файла _Microsoft.Private.CoreFx.NETCoreApp.4.6.0-preview1-26622-0.nupkg_, расположенного в директории собранной версии CoreFX, например, ...\corefx\bin\packages\...(Debug или Release).
 
 Значение версии `<RuntimeFrameworkVersion>` берём из перечня установленных Microsoft.NETCore.App, выполнив `dotnet --info` (раздел .NET Core runtimes installed)
