@@ -8,14 +8,14 @@
 
 **5.** Изменяем следующие файлы в соответствующей директории SDK (например,  в C:\Program Files\dotnet\sdk\2.1.400-preview-008942\Sdks\Microsoft.NET.Sdk\targets):
 
-в _Microsoft.NET.SupportedTargetFrameworks.props_ добавляем
+* в _Microsoft.NET.SupportedTargetFrameworks.props_ добавляем
 
 `<ItemGroup>`
 `...`
   `<SupportedTargetFramework Include=".NETCoreApp,Version=v2.2" DisplayName=".NET Core 2.2" />`
 `</ItemGroup>`
 
-в _Microsoft.NET.TargetFrameworkInference.targets_ исправляем строку
+* в _Microsoft.NET.TargetFrameworkInference.targets_ исправляем строку
 
 `    <NETCoreAppMaximumVersion>2.1</NETCoreAppMaximumVersion>`
 
