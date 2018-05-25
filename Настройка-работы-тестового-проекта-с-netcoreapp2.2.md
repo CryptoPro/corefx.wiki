@@ -1,4 +1,4 @@
-В качестве проекта для проведения тестирования можно использовать тесты из https://github.com/KovtunovSergey/GostCryptography (fork проекта https://github.com/AlexMAS/GostCryptography перенесенный на .Net Core)
+В качестве проекта для проведения тестирования можно использовать тесты из https://github.com/KovtunovSergey/GostCryptography (fork проекта https://github.com/AlexMAS/GostCryptography, перенесенный на .Net Core)
 
 **1.** Собираем CoreFX (Microsoft.Private.CoreFx.NETCoreApp.4.6.0-preview1-26622-0 и runtime.win-x64.Microsoft.Private.CoreFx.NETCoreApp.4.6.0-preview1-26622-0.nupkg)
 
