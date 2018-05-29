@@ -163,6 +163,7 @@
 3. Выполните, не выходя из под root (your_user_name необходимо заменить на имя пользователя Ubuntu)
 
 * `chown -R your_user_name:your_user_name /home/your_user_name/.cache/`
+* `chown -R your_user_name:your_user_name /home/your_user_name/.config/gtk-2.0`
 * `chown -R your_user_name:your_user_name /home/your_user_name/.config/dconf/user`
 * `chown -R your_user_name:your_user_name /home/your_user_name/.config/unity/`
 * `chown -R your_user_name:your_user_name /home/your_user_name/.config/nautilus/`
