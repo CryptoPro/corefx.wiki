@@ -164,4 +164,4 @@
 
 4. Выполните (не выходя из под root) `chown -R your_user_name:your_user_name /home/your_user_name/.config/dconf/user`, где your_user_name необходимо заменить на имя пользователя Ubuntu.
 
-5. После создания файла выполните `exit` (или нажмите Ctrl-D)
+5. Выйти из под root - набрать `exit` (или нажать Ctrl-D)
