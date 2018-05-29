@@ -55,6 +55,10 @@
 18. В bash выполните `sudo compiz` и в окне запущенного VcXsrv станет доступен графический интерфейс Ubuntu
 ![Ubuntu](https://cloud.githubusercontent.com/assets/9023392/16715587/97626d8c-46a1-11e6-9271-c5c921e0e4fb.png)
 
+
+
+***
+
 ## P.S. Некоторые настройки
 1. В Bash выполните `su`
 2. Перейти в директорию /etc/dbus-1/ и выполните команду `dir`. Если в директории нет файла session.conf, его необходимо создать с помощью `nano`. Содержание session.conf:
@@ -156,4 +160,8 @@
 
 `</busconfig>`
 
-3. После создания файла выполните `exit` (или нажмите Ctrl-D)
+3. Выполните (не выходя из под root) `chown -R your_user_name:your_user_name /home/your_user_name/.cache/`, где your_user_name необходимо заменить на имя пользователя Ubuntu.
+
+4. Выполните (не выходя из под root) `chown -R your_user_name:your_user_name /home/your_user_name/.config/dconf/user`, где your_user_name необходимо заменить на имя пользователя Ubuntu.
+
+5. После создания файла выполните `exit` (или нажмите Ctrl-D)
