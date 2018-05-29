@@ -165,3 +165,5 @@
 4. Выполните (не выходя из под root) `chown -R your_user_name:your_user_name /home/your_user_name/.config/dconf/user`, где your_user_name необходимо заменить на имя пользователя Ubuntu.
 
 5. Выйти из под root - набрать `exit` (или нажать Ctrl-D)
+
+6. В Bash выполните `sudo apt-get install libxpathselect1.4v5` (предварительно можно проверить наличие пакета через команду `dpkg -l | grep libxpathselect`)
