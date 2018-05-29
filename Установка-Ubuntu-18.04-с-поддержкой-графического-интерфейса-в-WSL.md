@@ -160,9 +160,14 @@
 
 `</busconfig>`
 
-3. Выполните (не выходя из под root) `chown -R your_user_name:your_user_name /home/your_user_name/.cache/`, где your_user_name необходимо заменить на имя пользователя Ubuntu.
+3. Выполните, не выходя из под root (your_user_name необходимо заменить на имя пользователя Ubuntu)
 
-4. Выполните (не выходя из под root) `chown -R your_user_name:your_user_name /home/your_user_name/.config/dconf/user`, где your_user_name необходимо заменить на имя пользователя Ubuntu.
+* `chown -R your_user_name:your_user_name /home/your_user_name/.cache/`
+* `chown -R your_user_name:your_user_name /home/your_user_name/.config/dconf/user`
+* `chown -R your_user_name:your_user_name /home/your_user_name/.config/unity/`
+* `chown -R your_user_name:your_user_name /home/your_user_name/.config/nautilus/`
+* `chown -R your_user_name:your_user_name /home/your_user_name/.local/share/`
+* `chown -R your_user_name:your_user_name /home/your_user_name/.config/gtk-3.0/`
 
 5. Выйти из под root - набрать `exit` (или нажать Ctrl-D)
 
