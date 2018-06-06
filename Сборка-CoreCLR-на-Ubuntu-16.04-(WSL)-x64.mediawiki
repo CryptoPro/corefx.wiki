@@ -18,3 +18,9 @@
             __UbuntuArch=amd64
             __UbuntuRepo="http://archive.ubuntu.com/ubuntu/"
             ;;
+* после строки 187 добавить:
+            if [["$__BuildArch" == "x64"]]; then
+            		cp $__CrossDir/x86/sources.list.$__LinuxCodeName $__RootfsDir/etc/apt/sources.list
+            else
+            		cp $__CrossDir/$__BuildArch/sources.list.$__LinuxCodeName $__RootfsDir/etc/apt/sources.list
+            fi
