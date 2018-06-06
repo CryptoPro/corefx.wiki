@@ -36,3 +36,5 @@
 [StackOverflow](https://stackoverflow.com/questions/14000173/tortoisegit-save-user-authentication-credentials)
 _____________________
 [Общие советы по работе](https://github.com/moneymanagerex/moneymanagerex/wiki/Working-with-Git-and-TortoiseGit-in-Windows)
+
+[Работа с Wiki GitHub](https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2)
