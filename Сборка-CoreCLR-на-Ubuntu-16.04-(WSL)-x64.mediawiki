@@ -72,3 +72,5 @@ sudo chmod +x ./cross/build-rootfs.sh
 
 sudo ./build.sh cross x64 skipnuget debug cmakeargs "-DSKIP_LLDBPLUGIN=true" clang3.9
 
+P.S.
+Дальше сборка CoreFX https://github.com/dotnet/coreclr/blob/master/Documentation/building/testing-with-corefx.md
