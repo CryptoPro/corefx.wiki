@@ -68,6 +68,7 @@ sudo chmod +x ./cross/build-rootfs.sh
 8. Вносим изменения в файл в ~/coreclr/CMakeList.txt
 * заменить строку 121 на:
                   elseif(CMAKE_SYSTEM_PROCESSOR STREQUAL x86_64 OR CMAKE_SYSTEM_PROCESSOR STREQUAL amd64 OR CMAKE_SYSTEM_PROCESSOR STREQUAL x64)
-9. Выполняем 
+9. Выполняем
+ 
 sudo ./build.sh cross x64 skipnuget debug cmakeargs "-DSKIP_LLDBPLUGIN=true" clang3.9
 
