@@ -46,4 +46,14 @@
             if(TARGET_ARCH_NAME MATCHES "^(arm|armel|x86|x64)$")
 * заменить строку 116 на:
             if(TARGET_ARCH_NAME STREQUAL "x86|x64")
+* после строки 134 добавить:
+            elseif(TARGET_ARCH_NAME STREQUAL "x64")
+              set(WITH_LLDB_LIBS "${CROSS_ROOTFS}/usr/lib/x86_64-linux-gnu" CACHE STRING "")
+              set(CHECK_LLVM_DIR "${CROSS_ROOTFS}/usr/lib/llvm-3.8/include")
+              if(EXISTS "${CHECK_LLVM_DIR}" AND IS_DIRECTORY "${CHECK_LLVM_DIR}")
+                set(WITH_LLDB_INCLUDES "${CHECK_LLVM_DIR}")
+              else()
+                set(WITH_LLDB_INCLUDES "${CROSS_ROOTFS}/usr/lib/llvm-3.6/include")
+              endif()
+
 
