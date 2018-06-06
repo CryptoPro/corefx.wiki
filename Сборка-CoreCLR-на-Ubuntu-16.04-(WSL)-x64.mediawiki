@@ -26,8 +26,13 @@
             else
             		cp $__CrossDir/$__BuildArch/sources.list.$__LinuxCodeName $__RootfsDir/etc/apt/sources.list
             fi
-5. Выполняем sudo ./cross/build-rootfs.sh x64 ,
-если не выполняется - sudo chmod +x ./cross/build-rootfs.sh
+5. Выполняем: 
+
+sudo ./cross/build-rootfs.sh x64 ,
+
+если не выполняется, т.к. не найден файл, выполняем (и повторяем п.5):
+
+sudo chmod +x ./cross/build-rootfs.sh
 
 6. Вносим изменения в файл в ~/coreclr/cross/toolchain.cmake
 
