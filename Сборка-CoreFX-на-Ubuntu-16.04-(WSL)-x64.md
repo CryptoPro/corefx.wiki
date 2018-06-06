@@ -8,7 +8,7 @@
 * sudo apt-get install libunwind8 libicu55 curl
 * sudo git clone https://github.com/KovtunovSergey/corefx/
 * sudo apt-get install debootstrap
-* sudo apt-get install qemu-user-static
+* sudo apt-get install qemu-user-static (на случай сборки под другие платформы, используя build-rootfs.sh)
 * sudo apt-get install lldb-3.8
 * sudo apt-get upgrade
 * cd ~/corefx
