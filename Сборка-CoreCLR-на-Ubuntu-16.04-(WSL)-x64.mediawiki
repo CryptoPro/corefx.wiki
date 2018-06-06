@@ -28,3 +28,10 @@
             fi
 5. Выполняем sudo ./cross/build-rootfs.sh x64 ,
 если не выполняется - sudo chmod +x ./cross/build-rootfs.sh
+
+6. Вносим изменения в файл в в ~/coreclr/cross/toolchain.cmake
+
+* после строки 29 добавить:
+            elseif(TARGET_ARCH_NAME STREQUAL "x64")
+              set(CMAKE_SYSTEM_PROCESSOR x86_64)
+            set(TOOLCHAIN "x86_64-linux-gnu")
