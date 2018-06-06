@@ -29,7 +29,7 @@
 5. Выполняем sudo ./cross/build-rootfs.sh x64 ,
 если не выполняется - sudo chmod +x ./cross/build-rootfs.sh
 
-6. Вносим изменения в файл в в ~/coreclr/cross/toolchain.cmake
+6. Вносим изменения в файл в ~/coreclr/cross/toolchain.cmake
 
 * после строки 29 добавить:
             elseif(TARGET_ARCH_NAME STREQUAL "x64")
@@ -55,5 +55,13 @@
               else()
                 set(WITH_LLDB_INCLUDES "${CROSS_ROOTFS}/usr/lib/llvm-3.6/include")
               endif()
-
+7. Вносим изменения в файл в ~/coreclr/cross/tryrun.cmake
+* заменить строку 16 на:
+            if(TARGET_ARCH_NAME MATCHES "^(armel|arm|arm64|x86|x64)$")
+* заменить строку 61 на:
+            if(TARGET_ARCH_NAME MATCHES "^(x86|x64)$")
+8. Вносим изменения в файл в ~/coreclr/CMakeList.txt
+* заменить строку 121 на:
+                  elseif(CMAKE_SYSTEM_PROCESSOR STREQUAL x86_64 OR CMAKE_SYSTEM_PROCESSOR STREQUAL amd64 OR CMAKE_SYSTEM_PROCESSOR STREQUAL x64)
+9. Выполняем sudo ./build.sh cross x64 skipnuget debug cmakeargs "-DSKIP_LLDBPLUGIN=true" clang3.9
 
