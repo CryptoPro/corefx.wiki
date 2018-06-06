@@ -35,3 +35,15 @@
             elseif(TARGET_ARCH_NAME STREQUAL "x64")
               set(CMAKE_SYSTEM_PROCESSOR x86_64)
             set(TOOLCHAIN "x86_64-linux-gnu")
+* после строки 74 добавить:
+            elseif(TARGET_ARCH_NAME STREQUAL "x64")
+              add_compile_param(CROSS_LINK_FLAGS "-m64")
+* после строки 108 добавить:
+            elseif(TARGET_ARCH_NAME STREQUAL "x64")
+              add_compile_options(-m64)
+              add_compile_options(-Wno-error=unused-command-line-argument)
+* заменить строку 115 на:
+            if(TARGET_ARCH_NAME MATCHES "^(arm|armel|x86|x64)$")
+* заменить строку 116 на:
+            if(TARGET_ARCH_NAME STREQUAL "x86|x64")
+
