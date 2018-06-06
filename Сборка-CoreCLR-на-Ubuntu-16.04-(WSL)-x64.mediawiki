@@ -28,7 +28,7 @@
             fi
 5. Выполняем: 
 
-sudo ./cross/build-rootfs.sh x64 ,
+sudo ./cross/build-rootfs.sh x64
 
 если не выполняется, т.к. не найден файл, выполняем (и повторяем п.5):
 
