@@ -52,3 +52,20 @@ git push --tags
 ## 4. Настройка сборки в форках
 
 Для настройки сборки через appveyor в форках, необходимо выполнить действия аналогичные пунктам 2.1 и 2.2. Затем модифицировать файл `appveyor.yml` (по факту единственным изменением будет замена токена github на зашифрованный токен владельца форка).
+
+## 5. RDP
+Для сборок включен RDP. Подключаться нужно к ip указанному в логе сборки, пользователь - DAIAD\appveyor.
+Пароль задаётся в переменных проекта на сайте, в разделе settings.
+
+В настоящий момент RDP подключается сразу после установки cps и перезагрузки машины.
+
+```powershell
+- ps: iex ((new-object net.webclient).DownloadString('https://raw.githubusercontent.com/appveyor/ci/master/scripts/enable-rdp.ps1'))
+```
+
+Есть возможность поставить "breackPoint" в скрипте сборки, для подключения через RDP в конкретный момент.
+```powershell
+- ps: $blockRdp = $true; iex ((new-object net.webclient).DownloadString('https://raw.githubusercontent.com/appveyor/ci/master/scripts/enable-rdp.ps1'))
+```
+
+RDP должен быть доступен в течении часа с момента инициализации машины.
