@@ -69,3 +69,5 @@ git push --tags
 ```
 
 RDP должен быть доступен в течении часа с момента инициализации машины.
+
+[Больше об RDP](https://www.appveyor.com/docs/how-to/rdp-to-build-worker/).
